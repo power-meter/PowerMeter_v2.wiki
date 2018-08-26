@@ -1,1 +1,1 @@
-![Gif](https://github.com/Halal-Face/PowerMeter_v2/blob/master/app/src/main/res/raw/gif/delete_db.gifv)
+![Gif](https://github.com/Halal-Face/PowerMeter_v2/blob/master/app/src/main/res/raw/gif/delete_db.gif)
