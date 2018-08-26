@@ -1,1 +1,1 @@
-`[[https://github.com/username/repository/blob/master/img/octocat.png|alt=octocat]]`
+![Gif](https://github.com/Halal-Face/PowerMeter_v2/blob/master/app/src/main/res/raw/gif/add_exercise.gif)
