@@ -1,0 +1,1 @@
+![Gif](https://github.com/Halal-Face/PowerMeter_v2/blob/master/app/src/main/res/raw/gif/edit_power.gif)
