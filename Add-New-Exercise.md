@@ -1,0 +1,1 @@
+`<img src="/app/src/main/res/raw/gif/add_exercise.gif"/>`
